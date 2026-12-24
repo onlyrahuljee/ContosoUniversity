@@ -1,0 +1,3 @@
+@model DateTime?
+@* Renders dates as text in the DisplayFormat (dd-MM-yyyy) as ASP.NET MVC 5 did; type="date" inputs reject that format. *@
+@Html.TextBox("", ViewData.TemplateInfo.FormattedModelValue, ViewData["htmlAttributes"])
